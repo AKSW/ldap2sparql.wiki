@@ -39,7 +39,7 @@ Configuration
 External Endpoint and pre-mapped data
 ---
 This ```example.ini``` uses a local Joseki 3.0 to query an RDF document with pre-mapped ldap data:
-%%
+```
 [SPARQL_ENDPOINT]
 server = localhost:2020/sparql
 defaultgraph = file:/path/to/backend/data/ldap.rdf
@@ -54,7 +54,7 @@ data = ldap://example.com/people/
 
 [MAPPING]
 mapping = external
-%%
+```
 
 External endpoint and on-the-fly mapping
 ---
